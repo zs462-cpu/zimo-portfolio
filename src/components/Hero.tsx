@@ -66,7 +66,7 @@ export default function Hero() {
                 <Github size={15} /> GitHub
               </a>
               <a
-                href="https://linkedin.com/in/zimosi" // TODO: update
+                href="https://www.linkedin.com/in/zimo-si/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 h-11 px-6 rounded-xl border border-white/10 text-white/70 text-[0.82rem] font-medium hover:border-white/25 hover:text-white transition-all"
@@ -74,7 +74,7 @@ export default function Hero() {
                 <Linkedin size={15} /> LinkedIn
               </a>
               <a
-                href="mailto:zs584@cornell.edu" // TODO: update
+                href="mailto:zs462@cornell.edu"
                 className="inline-flex items-center gap-2 h-11 px-6 rounded-xl border border-white/10 text-white/70 text-[0.82rem] font-medium hover:border-white/25 hover:text-white transition-all"
               >
                 <Mail size={15} /> Email

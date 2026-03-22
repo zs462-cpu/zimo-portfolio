@@ -7,8 +7,8 @@ const links = [
   {
     icon: <Mail size={18} />,
     label: "Email",
-    value: "zs584@cornell.edu", // TODO: update
-    href: "mailto:zs584@cornell.edu",
+    value: "zs462@cornell.edu",
+    href: "mailto:zs462@cornell.edu",
   },
   {
     icon: <Github size={18} />,
@@ -19,8 +19,8 @@ const links = [
   {
     icon: <Linkedin size={18} />,
     label: "LinkedIn",
-    value: "linkedin.com/in/zimosi", // TODO: update
-    href: "https://linkedin.com/in/zimosi",
+    value: "linkedin.com/in/zimo-si",
+    href: "https://www.linkedin.com/in/zimo-si/",
   },
   {
     icon: <FileText size={18} />,
